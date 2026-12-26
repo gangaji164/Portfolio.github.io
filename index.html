@@ -52,6 +52,39 @@ footer{padding:2.5rem 0}
 dialog{margin:auto;width:min(360px,92vw);background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:12px;padding:1rem}dialog::backdrop{background:#000a}
 dialog form{display:grid;gap:.6rem}
 @media(max-width:1000px){header nav a{font-size:.85rem}#cmd{display:none}}
+
+/* Portfolio RAG Chatbot Widget */
+.chat-fab{position:fixed;right:1.25rem;bottom:1.25rem;z-index:20;display:inline-flex;align-items:center;gap:.5rem;padding:.75rem 1.15rem;border:1px solid var(--acc);border-radius:999px;background:var(--acc);color:var(--bg);font:600 .92rem 'Instrument Sans',sans-serif;cursor:pointer;box-shadow:0 10px 28px rgba(0,0,0,.35);transition:transform .2s,opacity .2s}
+.chat-fab:hover{transform:translateY(-2px)}
+.chat-panel{position:fixed;right:1.25rem;bottom:4.9rem;z-index:20;width:min(390px,calc(100vw - 2rem));height:min(540px,calc(100vh - 6.5rem));display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:0 20px 50px rgba(0,0,0,.45);overflow:hidden;opacity:0;transform:translateY(12px) scale(.98);pointer-events:none;transition:opacity .2s,transform .2s}
+.chat-panel.open{opacity:1;transform:none;pointer-events:auto}
+.chat-head{display:flex;align-items:center;justify-content:space-between;padding:.85rem 1rem;border-bottom:1px solid var(--line);background:var(--bg)}
+.chat-head h3{font-size:1.05rem;margin:0;line-height:1.2}
+.chat-sub{font-size:.78rem;color:var(--muted)}
+.chat-close{background:none;border:1px solid var(--line);color:var(--fg);border-radius:6px;padding:.2rem .55rem;cursor:pointer;font-size:.95rem}
+.chat-close:hover{border-color:var(--acc);color:var(--acc)}
+.chat-body{flex:1;overflow-y:auto;padding:1rem;display:flex;flex-direction:column;gap:.75rem}
+.msg{max-width:88%;padding:.65rem .85rem;border-radius:10px;font-size:.9rem;line-height:1.5;white-space:pre-wrap;word-wrap:break-word}
+.msg.bot{align-self:flex-start;background:var(--bg);border:1px solid var(--line);color:var(--fg)}
+.msg.user{align-self:flex-end;background:var(--acc);color:var(--bg);font-weight:500}
+.msg.error{border-color:#ff7b72;color:#ff9b93}
+:root[data-theme=light] .msg.error{color:#a40e26}
+.msg-sources{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:.45rem}
+.src-chip{font-size:.72rem;padding:.15rem .45rem;border:1px solid var(--line);border-radius:999px;color:var(--muted);text-decoration:none;background:var(--card)}
+.src-chip:hover{border-color:var(--acc);color:var(--acc)}
+.chat-chips{display:flex;flex-wrap:wrap;gap:.4rem;padding:0 1rem .7rem}
+.chip{font:.78rem 'Instrument Sans',sans-serif;padding:.3rem .65rem;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--muted);cursor:pointer;transition:.15s}
+.chip:hover{border-color:var(--acc);color:var(--acc)}
+.chat-form{display:flex;gap:.5rem;padding:.75rem;border-top:1px solid var(--line);background:var(--bg)}
+.chat-form input{flex:1;min-width:0;padding:.55rem .75rem;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--fg);font:.9rem 'Instrument Sans',sans-serif}
+.chat-form input:focus{outline:none;border-color:var(--acc)}
+.chat-form button{padding:.55rem .9rem;border-radius:8px;border:none;background:var(--acc);color:var(--bg);font:600 .88rem 'Instrument Sans',sans-serif;cursor:pointer}
+.chat-form button:disabled{opacity:.55;cursor:not-allowed}
+.typing{display:inline-flex;gap:4px;padding:.2rem 0}
+.typing span{width:6px;height:6px;border-radius:50%;background:var(--muted);animation:bounce 1.2s infinite ease-in-out}
+.typing span:nth-child(2){animation-delay:.15s}.typing span:nth-child(3){animation-delay:.3s}
+@keyframes bounce{0%,80%,100%{transform:scale(.6);opacity:.5}40%{transform:scale(1);opacity:1}}
+@media(max-width:480px){.chat-panel{right:.6rem;bottom:4.6rem;width:calc(100vw - 1.2rem);height:min(520px,calc(100vh - 5.6rem))}.chat-fab{right:.8rem;bottom:.8rem}}
 </style>
 </head>
 <body>
@@ -116,6 +149,32 @@ dialog form{display:grid;gap:.6rem}
 </main>
 <footer id="contact"><div class="wrap">Ganga Gupta · <a href="mailto:ganga04082005@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/ganga-gupta-2b5258315/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/gangaji164" target="_blank" rel="noopener">GitHub</a></div></footer>
 <dialog id="pal" aria-label="Quick navigation"><form method="dialog"><a href="#about">About</a><a href="#education">Education</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a><a href="Ganga_Gupta_Resume.pdf" download>Download resume</a><button class="btn">Close</button></form></dialog>
+
+<!-- RAG Portfolio Chatbot -->
+<button id="chat-toggle" class="chat-fab" aria-expanded="false" aria-controls="chat-panel">💬 Ask AI</button>
+<aside id="chat-panel" class="chat-panel" role="dialog" aria-label="Portfolio assistant chatbot" aria-hidden="true">
+  <div class="chat-head">
+    <div>
+      <h3>Ask Ganga’s <em>AI</em></h3>
+      <div class="chat-sub">RAG chatbot powered by Pinecone</div>
+    </div>
+    <button id="chat-close" class="chat-close" aria-label="Close chat">✕</button>
+  </div>
+  <div id="chat-body" class="chat-body" aria-live="polite">
+    <div class="msg bot">Hi! I’m Ganga’s portfolio assistant. Ask me about her AI/ML projects, skills, education, achievements, or certifications.</div>
+  </div>
+  <div class="chat-chips" id="chat-chips">
+    <button type="button" class="chip" data-q="What are Ganga's featured projects?">Featured projects</button>
+    <button type="button" class="chip" data-q="What are her AI/ML skills?">AI/ML skills</button>
+    <button type="button" class="chip" data-q="What certifications does she have?">Certifications</button>
+    <button type="button" class="chip" data-q="How can I contact Ganga?">Contact</button>
+  </div>
+  <form id="chat-form" class="chat-form">
+    <input id="chat-input" type="text" placeholder="Ask about Ganga’s portfolio…" maxlength="600" autocomplete="off" required>
+    <button id="chat-send" type="submit">Send</button>
+  </form>
+</aside>
+
 <script>
 const menu=document.getElementById('menu'),nav=document.getElementById('nav');
 const setMenu=o=>{nav.classList.toggle('open',o);menu.setAttribute('aria-expanded',o)};
@@ -131,6 +190,104 @@ document.getElementById('theme').onclick=()=>{const t=root.dataset.theme==='ligh
 document.getElementById('cmd').onclick=()=>pal.showModal();
 addEventListener('keydown',e=>{if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k'){e.preventDefault();pal.open?pal.close():pal.showModal()}});
 pal.onclick=e=>{if(e.target.tagName==='A')pal.close()};
+
+/* Portfolio RAG Chatbot Logic */
+// If hosting the frontend separately (e.g. GitHub Pages), replace '/api/chat' with your deployed FastAPI URL.
+const CHAT_API_URL = '/api/chat';
+const chatToggle = document.getElementById('chat-toggle');
+const chatPanel = document.getElementById('chat-panel');
+const chatClose = document.getElementById('chat-close');
+const chatBody = document.getElementById('chat-body');
+const chatForm = document.getElementById('chat-form');
+const chatInput = document.getElementById('chat-input');
+const chatSend = document.getElementById('chat-send');
+const chatChips = document.getElementById('chat-chips');
+
+const setChatOpen = open => {
+  chatPanel.classList.toggle('open', open);
+  chatToggle.setAttribute('aria-expanded', String(open));
+  chatPanel.setAttribute('aria-hidden', String(!open));
+  if (open) chatInput.focus();
+};
+
+chatToggle.onclick = () => setChatOpen(!chatPanel.classList.contains('open'));
+chatClose.onclick = () => setChatOpen(false);
+addEventListener('keydown', e => {
+  if (e.key === 'Escape' && chatPanel.classList.contains('open')) setChatOpen(false);
+});
+
+const appendMsg = (text, role, sources = []) => {
+  const wrap = document.createElement('div');
+  wrap.className = `msg ${role}`;
+  wrap.textContent = text;
+  if (sources.length) {
+    const srcRow = document.createElement('div');
+    srcRow.className = 'msg-sources';
+    sources.slice(0, 3).forEach(s => {
+      const el = document.createElement(s.url ? 'a' : 'span');
+      el.className = 'src-chip';
+      el.textContent = s.title;
+      if (s.url) {
+        el.href = s.url;
+        if (s.url.startsWith('http')) {
+          el.target = '_blank';
+          el.rel = 'noopener';
+        }
+      }
+      srcRow.appendChild(el);
+    });
+    wrap.appendChild(srcRow);
+  }
+  chatBody.appendChild(wrap);
+  chatBody.scrollTop = chatBody.scrollHeight;
+  return wrap;
+};
+
+const askPortfolio = async question => {
+  const q = question.trim();
+  if (!q) return;
+  if (chatChips) chatChips.style.display = 'none';
+  appendMsg(q, 'user');
+  chatInput.value = '';
+  chatSend.disabled = true;
+
+  const typing = document.createElement('div');
+  typing.className = 'msg bot';
+  typing.innerHTML = '<div class="typing" aria-label="Thinking"><span></span><span></span><span></span></div>';
+  chatBody.appendChild(typing);
+  chatBody.scrollTop = chatBody.scrollHeight;
+
+  try {
+    const res = await fetch(CHAT_API_URL, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ message: q })
+    });
+    const data = await res.json().catch(() => ({}));
+    typing.remove();
+    if (!res.ok) {
+      appendMsg(data.detail || 'Could not reach the RAG backend. Please make sure the server is running.', 'bot error');
+      return;
+    }
+    appendMsg(data.answer, 'bot', data.sources || []);
+  } catch (err) {
+    typing.remove();
+    appendMsg('Network error: make sure the FastAPI server is running (`uvicorn app:app --reload`).', 'bot error');
+  } finally {
+    chatSend.disabled = false;
+    chatInput.focus();
+  }
+};
+
+chatForm.onsubmit = e => {
+  e.preventDefault();
+  askPortfolio(chatInput.value);
+};
+
+chatChips.onclick = e => {
+  const chip = e.target.closest('.chip');
+  if (chip) askPortfolio(chip.dataset.q);
+};
 </script>
 </body>
 </html>
