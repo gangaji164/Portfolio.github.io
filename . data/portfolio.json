@@ -1,0 +1,156 @@
+[
+  {
+    "id": "profile-overview",
+    "category": "About",
+    "title": "Ganga Gupta — Profile & Career Objective",
+    "url": "#about",
+    "text": "Ganga Gupta is a B.Tech student specializing in Artificial Intelligence and Machine Learning at Pranveer Singh Institute of Technology (PSIT), Kanpur (2023–2027), with a CGPA of 8.67/10 (till 6th semester). She is an aspiring AI/ML Engineer and Full-Stack Developer interested in software engineering, data structures & algorithms, computer vision, generative AI, and web development. She enjoys problem-solving with DSA and building practical AI-powered applications. She is actively looking for opportunities to apply her technical skills and contribute to innovative projects."
+  },
+  {
+    "id": "contact-info",
+    "category": "Contact",
+    "title": "Contact Details & Social Profiles",
+    "url": "#contact",
+    "text": "Ganga Gupta can be reached via email at ganga04082005@gmail.com or phone at +91 8787269520. Her online profiles are GitHub (https://github.com/gangaji164), LinkedIn (https://www.linkedin.com/in/ganga-gupta-2b5258315/), LeetCode (https://leetcode.com/u/Ganga-16/), and HackerRank (https://www.hackerrank.com/profile/Ganga_G)."
+  },
+  {
+    "id": "education-btech",
+    "category": "Education",
+    "title": "B.Tech in AI and Machine Learning (PSIT Kanpur)",
+    "url": "#education",
+    "text": "2023–2027: B.Tech in Artificial Intelligence and Machine Learning at Pranveer Singh Institute of Technology (PSIT), Kanpur. CGPA: 8.67/10 (till 6th semester)."
+  },
+  {
+    "id": "education-schooling",
+    "category": "Education",
+    "title": "Class XII & Class X (CBSE)",
+    "url": "#education",
+    "text": "2022–2023: Class XII (CBSE) from Dayawati Modi Public School, Raebareli with 77.4%. 2020–2021: Class X (CBSE) from Dayawati Modi Public School, Raebareli with 85.4%."
+  },
+  {
+    "id": "skills-languages-web",
+    "category": "Skills",
+    "title": "Programming Languages, Frontend & Backend",
+    "url": "#skills",
+    "text": "Programming languages: Python, C, C++, SQL, JavaScript. Frontend technologies: React.js, HTML5, CSS3, Leaflet.js. Backend technologies: Node.js. Databases: MySQL, MongoDB, Oracle."
+  },
+  {
+    "id": "skills-ai-core-tools",
+    "category": "Skills",
+    "title": "AI/ML, Core CS & Developer Tools",
+    "url": "#skills",
+    "text": "AI and Machine Learning skills: Machine Learning, Deep Learning, Generative AI, NLP, Scikit-learn, OpenCV, MediaPipe, dlib, NumPy, Pandas. Core Computer Science fundamentals: Data Structures and Algorithms (DSA), OOP (Object-Oriented Programming), DBMS, Operating Systems, Computer Networks. Developer tools: Git, GitHub, Jupyter Notebook."
+  },
+  {
+    "id": "project-meghdrishti",
+    "category": "Projects",
+    "title": "Meghdrishti — Next-Month Drought Prediction",
+    "url": "https://github.com/gangaji164/Drought-Monitoring-and-Analysis",
+    "text": "Project: Meghdrishti (Next-Month Drought Prediction, 2026). A machine learning system for next-month drought prediction covering 18 districts across Uttar Pradesh, Madhya Pradesh, and Rajasthan. Uses NASA POWER climate data from 1981–2025, generates SPI-3 drought labels, and engineers lag and rolling rainfall features for temporal drought prediction. GitHub: https://github.com/gangaji164/Drought-Monitoring-and-Analysis"
+  },
+  {
+    "id": "project-yumtum",
+    "category": "Projects",
+    "title": "YumTum — AI-Powered Multilingual Recipe Generator",
+    "url": "https://github.com/gangaji164/fridge-to-recipe",
+    "text": "Project: YumTum (2026, Generative AI and Text-to-Speech). An AI-powered recipe generator that creates recipes from whatever ingredients you already have, supporting English, Hindi, and Haryanvi. Features dynamic ingredient scaling based on serving size, structured AI responses, and text-to-speech integration for voice-guided recipe instructions. GitHub: https://github.com/gangaji164/fridge-to-recipe"
+  },
+  {
+    "id": "project-feelmate",
+    "category": "Projects",
+    "title": "FeelMate — Real-Time Human Emotion Recognition",
+    "url": "https://github.com/gangaji164/FeelMate-Real-Time-Human-Emotion-Recognition-System",
+    "text": "Project: FeelMate. A real-time human emotion recognition system built by Ganga Gupta. GitHub: https://github.com/gangaji164/FeelMate-Real-Time-Human-Emotion-Recognition-System"
+  },
+  {
+    "id": "project-driver-drowsiness",
+    "category": "Projects",
+    "title": "Driver Drowsiness Detection",
+    "url": "https://github.com/gangaji164/-Driver-Drowsiness-Detection",
+    "text": "Project: Driver Drowsiness Detection. Tracks facial landmarks in real time, detects eye closure using the eye aspect ratio (EAR), and raises an alert to help prevent drowsy driving. Tech stack: Python, OpenCV, dlib, NumPy. GitHub: https://github.com/gangaji164/-Driver-Drowsiness-Detection"
+  },
+  {
+    "id": "project-signify",
+    "category": "Projects",
+    "title": "Signify — Real-Time Sign Language Translator",
+    "url": "https://github.com/gangaji164/Sign-Language-Translator-",
+    "text": "Project: Signify (AI-powered Sign Language Translator, 2025). A real-time sign language translator that detects hand landmarks, classifies gestures, and converts sign gestures into text. The prediction pipeline is optimized for low-latency real-time inference and responsive user interaction. Tech stack: Python, OpenCV, MediaPipe. GitHub: https://github.com/gangaji164/Sign-Language-Translator-"
+  },
+  {
+    "id": "project-campus-compass",
+    "category": "Projects",
+    "title": "Campus Compass — Smart Campus Navigation System",
+    "url": "https://github.com/gangaji164/-Campus-Compass-Smart-Campus-Navigation-System",
+    "text": "Project: Campus Compass. A real-time navigation system that helps students, faculty, and visitors find their way around campus. Selected as a TechExpo'25 (PSIT) finalist from 200+ teams for demonstrating innovation. Tech stack: HTML, CSS, JavaScript, Leaflet.js, OpenStreetMap. GitHub: https://github.com/gangaji164/-Campus-Compass-Smart-Campus-Navigation-System"
+  },
+  {
+    "id": "project-weatherly",
+    "category": "Projects",
+    "title": "Weatherly — Weather Web Application",
+    "url": "https://github.com/gangaji164/Weatherly",
+    "text": "Project: Weatherly. A full-stack weather web application. Tech stack: JavaScript, HTML, CSS, Node.js, MongoDB. GitHub: https://github.com/gangaji164/Weatherly"
+  },
+  {
+    "id": "project-leetcode-repo",
+    "category": "Projects",
+    "title": "LeetCode Solutions Repository",
+    "url": "https://github.com/gangaji164/LeetCode-Programs",
+    "text": "Project: LeetCode Solutions. A curated repository of data structures and algorithms problem solutions written in Python and C++. GitHub: https://github.com/gangaji164/LeetCode-Programs"
+  },
+  {
+    "id": "achievements",
+    "category": "Achievements",
+    "title": "Key Achievements & Competitive Programming",
+    "url": "#achievements",
+    "text": "Key achievements: (1) TechExpo'25 at PSIT: Campus Compass was selected as a finalist from 200+ teams. (2) LeetCode: Solved 300+ data structures and algorithms problems (https://leetcode.com/u/Ganga-16/). (3) HackerRank: 5 stars in Python and 4 stars in Problem Solving (https://www.hackerrank.com/profile/Ganga_G). (4) Academic: 8.67/10 CGPA till 6th semester in B.Tech AI & ML."
+  },
+  {
+    "id": "cert-genai-microsoft",
+    "category": "Certifications",
+    "title": "Career Essentials in Generative AI (Microsoft & LinkedIn)",
+    "url": "#certifications",
+    "text": "Certification: Career Essentials in Generative AI by Microsoft and LinkedIn Learning. Completed May 26, 2026 (4 hours 18 minutes). Top skills covered: Microsoft Copilot, Generative AI, Responsible AI. Certificate ID: ff94416c7212cb177d2ad88cca78438814ea6655486ce05e44a234f3607261e."
+  },
+  {
+    "id": "cert-udemy-aiml",
+    "category": "Certifications",
+    "title": "Complete A.I. & Machine Learning, Data Science Bootcamp (Udemy)",
+    "url": "#certifications",
+    "text": "Certification: Complete A.I. & Machine Learning, Data Science Bootcamp on Udemy. Completed May 3, 2026 (44 total hours). Instructors: Andrei Neagoie and Daniel Bourke. Certificate number: UC-96bdbc0a-a57f-49dc-b55f-db82a0eae5b9."
+  },
+  {
+    "id": "cert-hackerrank-ps",
+    "category": "Certifications",
+    "title": "Problem Solving (Basic) — HackerRank",
+    "url": "#certifications",
+    "text": "Certification: Problem Solving (Basic) skill certification test from HackerRank. Earned on February 7, 2026. Certificate ID: 2CEF96630EE5."
+  },
+  {
+    "id": "cert-walmart-forage",
+    "category": "Certifications",
+    "title": "Advanced Software Engineering Job Simulation (Walmart Global Tech)",
+    "url": "#certifications",
+    "text": "Certification: Advanced Software Engineering Job Simulation by Walmart Global Tech on Forage. Completed January 3, 2026 (Nov 2025 to Jan 2026). Practical tasks completed in Advanced Data Structures, Software Architecture, Relational Database Design, and Data Munging."
+  },
+  {
+    "id": "cert-aws-forage",
+    "category": "Certifications",
+    "title": "Solutions Architecture Job Simulation (AWS)",
+    "url": "#certifications",
+    "text": "Certification: Solutions Architecture Job Simulation by AWS on Forage. Completed May 12, 2025. Practical tasks completed in designing a simple, scalable hosting architecture."
+  },
+  {
+    "id": "cert-infosys-python",
+    "category": "Certifications",
+    "title": "Infosys Springboard Python Certifications",
+    "url": "#certifications",
+    "text": "Infosys Springboard certifications: (1) Python Foundation Certification, Jan 2026. (2) Python for Data Science, completed January 28, 2025. (3) Programming Fundamentals using Python - Part 2, completed January 6, 2025."
+  },
+  {
+    "id": "cert-other",
+    "category": "Certifications",
+    "title": "NPTEL, Forage Simulations & Hackathon Participation",
+    "url": "#certifications",
+    "text": "Additional certifications and participation: (1) NPTEL: Introduction to Drought Monitoring and Analysis (hands-on workshop). (2) Deloitte Australia Data Analytics job simulation on Forage. (3) Tata GenAI Data Analytics job simulation on Forage. (4) HacktoLearn participation certificate (Unstop, organized by Kanpur Institute of Technology (KIT), Kanpur, Team 2k23.psitaiml2311088). (5) HackTheRank online quiz event participation certificate (HackerRank)."
+  }
+]
