@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ganga Gupta | AI/ML student and Full-Stack Developer</title>
+<meta name="description" content="Portfolio of Ganga Gupta: AI/ML and full-stack projects, skills and certifications.">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@600&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0d0b;--fg:#ecefe6;--card:#111410;--line:#2a3025;--muted:#a9b0a2;--acc:#b9f24a}
+:root[data-theme=light]{--bg:#f7f8f3;--fg:#171a14;--card:#fff;--line:#d8ddcf;--muted:#555c4d;--acc:#3f6b00}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:4.5rem}
+body{font:400 1rem/1.65 'Instrument Sans',system-ui,sans-serif;background:var(--bg);color:var(--fg)}
+h1,h2,h3{font-family:'Source Serif 4',Georgia,serif;line-height:1.05;font-weight:600}
+h1{font-size:clamp(3rem,8vw,5.5rem)}h2{font-size:clamp(2.2rem,5vw,3.4rem);margin-bottom:2rem}h3{font-size:1.35rem;margin-bottom:.6rem}
+em{font-style:normal;color:var(--acc)}
+a{color:inherit;text-underline-offset:4px}:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.wrap{width:min(1100px,100% - 2.5rem);margin:auto}section{padding:5rem 0;border-bottom:1px solid var(--line)}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;min-height:4.2rem;flex-wrap:wrap}
+.logo{font-weight:600;text-decoration:none}nav{display:flex;gap:1.1rem}nav a{text-decoration:none;color:var(--muted)}nav a:hover,nav a[aria-current]{color:var(--acc)}#menu{display:none}
+.hero,.two{display:grid;grid-template-columns:1.4fr 1fr;gap:3rem;align-items:center}
+.role{margin:1.2rem 0;color:var(--muted);font-size:1.15rem}
+.row{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{display:inline-block;padding:.7rem 1.2rem;border:1px solid #3a4234;border-radius:4px;background:none;color:var(--fg);font:600 .95rem 'Instrument Sans',sans-serif;text-decoration:none;cursor:pointer}
+.btn.fill,.btn:hover{background:var(--acc);color:var(--bg)}
+pre{margin-top:1.5rem;padding:1.2rem;background:var(--card);border:1px solid var(--line);border-radius:8px;font:.85rem/1.8 ui-monospace,monospace;white-space:pre-wrap}
+.photo{border:1px solid #3a4a28;padding:1rem;background:var(--card)}
+.photo img{display:block;width:100%;background:linear-gradient(#1c2416,#34451f)}
+.photo p{margin-top:.6rem;color:var(--acc);font-size:.85rem}
+dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1rem}
+dl div{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:1.3rem;transition:.25s}
+dl div:hover,.feature article:hover,.list article:hover{transform:translateY(-4px);border-color:var(--c,var(--acc))}
+dt{color:var(--acc);font-weight:600;margin-bottom:.4rem}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1rem;margin-bottom:2rem}
+.stats b{display:block;font:600 2.6rem 'Source Serif 4',serif}.stats span{color:var(--muted)}
+.feature,.list{display:grid;gap:1.2rem;margin-bottom:1.2rem}
+.feature article,.list article{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1.6rem;transition:.25s}
+.feature article:nth-child(1),.list article:nth-child(4n+1){--c:var(--acc)}.feature article:nth-child(2),.list article:nth-child(4n+2){--c:#6ea8ff}.list article:nth-child(4n+3){--c:#b58cff}.list article:nth-child(4n){--c:#ff9a4d}
+.tech{color:var(--c);margin:.6rem 0}article>a,article div a{color:var(--c)}
+footer{padding:2.5rem 0}
+@media(max-width:760px){.hero,.two{grid-template-columns:1fr}#menu{display:block}nav{display:none;width:100%;flex-direction:column;padding:1rem 0}nav.open{display:flex}section{padding:3.5rem 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+.tools{display:flex;gap:.5rem}.tools .btn{padding:.35rem .7rem}
+.certs{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1rem}
+.cert{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.8rem;text-decoration:none;transition:.25s}
+.cert:hover{transform:translateY(-6px);border-color:var(--acc)}
+.cert img{width:100%;aspect-ratio:4/3;object-fit:contain;background:#fff;border-radius:6px}
+.cert h3{font-size:1.1rem;margin:.6rem 0 .2rem}.cert p{color:var(--muted);font-size:.9rem}
+:root[data-theme=light] .feature article,:root[data-theme=light] .list article{--c:var(--acc)}
+dialog{margin:auto;width:min(360px,92vw);background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:12px;padding:1rem}dialog::backdrop{background:#000a}
+dialog form{display:grid;gap:.6rem}
+@media(max-width:1000px){header nav a{font-size:.85rem}#cmd{display:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a class="logo" href="#top">Ganga Gupta</a>
+<button id="menu" class="btn" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav"><a href="#about">About</a><a href="#education">Education</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a></nav><div class="tools"><button id="cmd" class="btn">Command ⌘K</button><button id="theme" class="btn" aria-label="Switch light or dark theme">☀️</button></div>
+</div></header>
+<main id="top">
+<section class="top"><div class="wrap hero">
+<div>
+<h1>Building<br>ideas that<br><em>learn.</em></h1>
+<p class="role">Ganga Gupta, AI/ML student and aspiring Full-Stack Developer</p>
+<p>I’m a B.Tech student at PSIT Kanpur (2023–2027). I build practical applications with computer vision, data and the web.</p>
+<div class="row"><a class="btn fill" href="#projects">View projects</a><a class="btn" href="Ganga_Gupta_Resume.pdf" download>Download resume</a></div>
+<div class="row"><a href="https://github.com/gangaji164" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/ganga-gupta-2b5258315/" target="_blank" rel="noopener">LinkedIn</a><a href="https://leetcode.com/u/Ganga-16/" target="_blank" rel="noopener">LeetCode</a></div>
+</div>
+<div class="photo"><img src="ph.png" alt="Portrait of Ganga Gupta"><p>Ganga Gupta, PSIT Kanpur, 2023–2027</p></div>
+</div></section>
+
+<section id="about" class="alt"><div class="wrap two">
+<h2>Curious by <em>default.</em></h2>
+<div><p>I’m a B.Tech student in Artificial Intelligence and Machine Learning with a CGPA of 8.67/10 (till 6th semester), interested in AI/ML, software engineering and full-stack development.</p>
+<p style="margin-top:1rem">I enjoy problem-solving with data structures and algorithms, and building AI-powered tools. I’m looking for opportunities to apply my skills and contribute to innovative projects.</p></div>
+</div></section><section id="education"><div class="wrap"><h2>Academic <em>background.</em></h2><dl><div><dt>2023–2027</dt><dd>B.Tech in AI and Machine Learning, Pranveer Singh Institute of Technology, Kanpur. CGPA 8.67/10 (till 6th semester)</dd></div><div><dt>2022–2023</dt><dd>Class XII (CBSE), Dayawati Modi Public School, Raebareli. 77.4%</dd></div><div><dt>2020–2021</dt><dd>Class X (CBSE), Dayawati Modi Public School, Raebareli. 85.4%</dd></div></dl></div></section>
+<section id="projects" class="dark"><div class="wrap">
+<h2>Things I’ve <em>built.</em></h2>
+<div class="feature">
+<article><h3>Meghdrishti</h3><p>Next-month drought prediction for 18 districts in Uttar Pradesh, Madhya Pradesh and Rajasthan.</p><p>Uses NASA POWER climate data (1981–2025), SPI-3 drought labels, and lag and rolling rainfall features.</p><p class="tech">2026, machine learning</p><a href="https://github.com/gangaji164/Drought-Monitoring-and-Analysis" target="_blank" rel="noopener">Code</a></article>
+<article><h3>YumTum</h3><p>AI recipe generator that works from the ingredients you have, in English, Hindi and Haryanvi.</p><p>Scales ingredients by serving size and reads instructions aloud.</p><p class="tech">2026, generative AI and text-to-speech</p><a href="https://github.com/gangaji164/fridge-to-recipe" target="_blank" rel="noopener">Code</a></article>
+</div>
+<div class="list">
+<article><h3>FeelMate</h3><p>Real-time human emotion recognition system.</p><a href="https://github.com/gangaji164/FeelMate-Real-Time-Human-Emotion-Recognition-System" target="_blank" rel="noopener">Code</a></article>
+<article><h3>Driver drowsiness detection</h3><div><p>Tracks facial landmarks in real time, detects eye closure using eye aspect ratio (EAR) and raises an alert.</p><p class="tech">Python, OpenCV, dlib, NumPy</p></div><a href="https://github.com/gangaji164/-Driver-Drowsiness-Detection" target="_blank" rel="noopener">Code</a></article>
+<article><h3>Signify</h3><div><p>Real-time sign language translator that detects hand landmarks, classifies gestures and turns them into text with low latency.</p><p class="tech">Python, OpenCV, MediaPipe</p></div><a href="https://github.com/gangaji164/Sign-Language-Translator-" target="_blank" rel="noopener">Code</a></article>
+<article><h3>Campus Compass</h3><div><p>Real-time navigation that helps students, faculty and visitors find their way around campus. TechExpo’25 finalist from 200+ teams.</p><p class="tech">HTML, CSS, JavaScript, Leaflet.js, OpenStreetMap</p></div><a href="https://github.com/gangaji164/-Campus-Compass-Smart-Campus-Navigation-System" target="_blank" rel="noopener">Code</a></article>
+<article><h3>Weatherly</h3><div><p>A weather web application.</p><p class="tech">JavaScript, HTML, CSS, Node.js, MongoDB</p></div><a href="https://github.com/gangaji164/Weatherly" target="_blank" rel="noopener">Code</a></article>
+<article><h3>LeetCode solutions</h3><div><p>Solutions covering algorithms and data structures.</p><p class="tech">Python, C++</p></div><a href="https://github.com/gangaji164/LeetCode-Programs" target="_blank" rel="noopener">Code</a></article>
+</div>
+</div></section><section id="skills"><div class="wrap">
+<h2>Tools and <em>fundamentals.</em></h2>
+<dl>
+<div><dt>Programming languages</dt><dd>Python, C, C++, SQL, JavaScript</dd></div>
+<div><dt>Frontend</dt><dd>React.js, HTML5, CSS3, Leaflet.js</dd></div>
+<div><dt>Backend</dt><dd>Node.js</dd></div>
+<div><dt>AI and machine learning</dt><dd>Machine learning, deep learning, generative AI, NLP, Scikit-learn, OpenCV, MediaPipe, dlib, NumPy, Pandas</dd></div>
+<div><dt>Databases</dt><dd>MySQL, MongoDB, Oracle</dd></div>
+<div><dt>Developer tools</dt><dd>Git, GitHub, Jupyter Notebook</dd></div>
+<div><dt>Core computer science</dt><dd>Data structures and algorithms, OOP, DBMS, operating systems, computer networks</dd></div>
+</dl>
+</div></section><section id="achievements"><div class="wrap"><h2>What I’ve <em>achieved.</em></h2><div class="stats"><div><b>300+</b><span>LeetCode problems</span></div><div><b>5★</b><span>HackerRank Python</span></div><div><b>4★</b><span>Problem solving</span></div><div><b><em>8.67</em></b><span>CGPA till 6th semester</span></div></div><dl><div><dt>TechExpo’25, PSIT</dt><dd>Campus Compass selected as a finalist from 200+ teams</dd></div><div><dt>LeetCode</dt><dd>300+ data structures and algorithms problems solved. <a href="https://leetcode.com/u/Ganga-16/" target="_blank" rel="noopener">View profile</a></dd></div><div><dt>HackerRank</dt><dd>5 stars in Python, 4 stars in Problem Solving. <a href="https://www.hackerrank.com/profile/Ganga_G" target="_blank" rel="noopener">View profile</a></dd></div></dl></div></section>
+<section id="certifications"><div class="wrap"><h2>Certifications and <em>courses.</em></h2><div class="certs"><a class="cert" href="certs/2026-05-26.jpg" target="_blank"><img src="certs/2026-05-26.jpg" alt="Certificate: Career Essentials in Generative AI" loading="lazy"><h3>Career Essentials in Generative AI</h3><p>Microsoft and LinkedIn, May 2026</p></a>
+<a class="cert" href="certs/2026-05-03.jpg" target="_blank"><img src="certs/2026-05-03.jpg" alt="Certificate: A.I. and Machine Learning, Data Science Bootcamp" loading="lazy"><h3>A.I. and Machine Learning, Data Science Bootcamp</h3><p>Udemy, May 2026</p></a>
+<a class="cert" href="certs/2026-02-07.jpg" target="_blank"><img src="certs/2026-02-07.jpg" alt="Certificate: Problem Solving (Basic)" loading="lazy"><h3>Problem Solving (Basic)</h3><p>HackerRank, Feb 2026</p></a>
+<a class="cert" href="certs/2026-01-03.jpg" target="_blank"><img src="certs/2026-01-03.jpg" alt="Certificate: Advanced Software Engineering job simulation" loading="lazy"><h3>Advanced Software Engineering job simulation</h3><p>Walmart Global Tech on Forage, Jan 2026</p></a>
+<a class="cert" href="certs/2025-05-12.jpg" target="_blank"><img src="certs/2025-05-12.jpg" alt="Certificate: Solutions Architecture job simulation" loading="lazy"><h3>Solutions Architecture job simulation</h3><p>AWS on Forage, May 2025</p></a>
+<a class="cert" href="certs/2025-01-31.jpg" target="_blank"><img src="certs/2025-01-31.jpg" alt="Certificate: Python for Data Science" loading="lazy"><h3>Python for Data Science</h3><p>Infosys Springboard, Jan 2025</p></a>
+<a class="cert" href="certs/2025-01-28.jpg" target="_blank"><img src="certs/2025-01-28.jpg" alt="Certificate: Programming Fundamentals using Python, Part 2" loading="lazy"><h3>Programming Fundamentals using Python, Part 2</h3><p>Infosys Springboard, Jan 2025</p></a>
+<a class="cert" href="certs/2026-01-30.jpg" target="_blank"><img src="certs/2026-01-30.jpg" alt="Certificate: HacktoLearn, participation" loading="lazy"><h3>HacktoLearn, participation</h3><p>KIT Kanpur on Unstop</p></a>
+<a class="cert" href="certs/2026-03-20.jpg" target="_blank"><img src="certs/2026-03-20.jpg" alt="Certificate: HackTheRank quiz, participation" loading="lazy"><h3>HackTheRank quiz, participation</h3><p>Online quiz event</p></a>
+</div><dl style="margin-top:1rem"><div><dt>Infosys Springboard</dt><dd>Python Foundation Certification, Jan 2026</dd></div><div><dt>NPTEL</dt><dd>Introduction to Drought Monitoring and Analysis, hands-on workshop</dd></div><div><dt>Deloitte Australia</dt><dd><a href="https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/9PBTqmSxAf6zZTseP/io9DzWKe3PTsiS6GG_9PBTqmSxAf6zZTseP_MZvkQFBdnWoC4gwuP_1754584739138_completion_certificate.pdf" target="_blank" rel="noopener">Data Analytics job simulation (Forage)</a></dd></div><div><dt>Tata</dt><dd><a href="https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/ifobHAoMjQs9s6bKS/gMTdCXwDdLYoXZ3wG_ifobHAoMjQs9s6bKS_MZvkQFBdnWoC4gwuP_1751558963356_completion_certificate.pdf" target="_blank" rel="noopener">GenAI Data Analytics job simulation (Forage)</a></dd></div></dl></div></section>
+</main>
+<footer id="contact"><div class="wrap">Ganga Gupta · <a href="mailto:ganga04082005@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/ganga-gupta-2b5258315/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/gangaji164" target="_blank" rel="noopener">GitHub</a></div></footer>
+<dialog id="pal" aria-label="Quick navigation"><form method="dialog"><a href="#about">About</a><a href="#education">Education</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a><a href="Ganga_Gupta_Resume.pdf" download>Download resume</a><button class="btn">Close</button></form></dialog>
+<script>
+const menu=document.getElementById('menu'),nav=document.getElementById('nav');
+const setMenu=o=>{nav.classList.toggle('open',o);menu.setAttribute('aria-expanded',o)};
+menu.onclick=()=>setMenu(!nav.classList.contains('open'));
+nav.onclick=e=>{if(e.target.tagName==='A')setMenu(false)};
+addEventListener('keydown',e=>{if(e.key==='Escape')setMenu(false)});
+const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)nav.querySelectorAll('a').forEach(a=>a.hash==='#'+e.target.id?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))}),{rootMargin:'-45% 0px -50%'});
+document.querySelectorAll('section[id]').forEach(s=>spy.observe(s));
+
+const root=document.documentElement,pal=document.getElementById('pal');
+try{root.dataset.theme=localStorage.getItem('theme')||'dark'}catch(e){}
+document.getElementById('theme').onclick=()=>{const t=root.dataset.theme==='light'?'dark':'light';root.dataset.theme=t;try{localStorage.setItem('theme',t)}catch(e){}};
+document.getElementById('cmd').onclick=()=>pal.showModal();
+addEventListener('keydown',e=>{if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k'){e.preventDefault();pal.open?pal.close():pal.showModal()}});
+pal.onclick=e=>{if(e.target.tagName==='A')pal.close()};
+</script>
+</body>
+</html>
